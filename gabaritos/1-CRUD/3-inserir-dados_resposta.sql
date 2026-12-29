@@ -8,4 +8,5 @@ VALUES
 -- Insira 1 nova classe salarial, sem declarar o atributo id_salario
 INSERT INTO salario_classe(salario, nivel)
 VALUES
-(6700, 'plena');
+(6700, 'pleno'),
+(1200, 'senior');
